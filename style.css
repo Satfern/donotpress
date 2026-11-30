@@ -1,0 +1,43 @@
+body {
+  background-color: #F3E6D5;
+  text-align: center;
+}
+
+#container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+button {
+  border-radius: 50%;
+  height: 300px;
+  width: 300px;
+  font-size: 2.5rem;
+  border: solid black 5px;
+  background-color: #E00000;
+  color: white;
+  padding: 5px;
+}
+
+#wish {
+  width: 300px;
+  height: 20px;
+  margin-top: 10px;
+  border: none;
+}
+
+@media (max-width: 688px) {
+
+  button {
+    height: 250px;
+    width: 250px;
+    font-size: 2rem;
+  }
+
+  #wish {
+    width: 250px;
+  }
+}
